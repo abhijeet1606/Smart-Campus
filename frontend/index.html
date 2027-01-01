@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Smart Campus | Student Login</title><link rel="stylesheet" href="css/style.css"></head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-visual">
+      <div class="brand brand-light"><span class="brand-mark">SC</span><span>SMART CAMPUS</span></div>
+      <div class="visual-copy"><span class="eyebrow">YOUR CAMPUS. YOUR VOICE.</span><h1>Better campus life starts with being heard.</h1><p>A simple, transparent way to report issues, share feedback and follow every update.</p></div>
+      <div class="visual-foot">A connected campus experience</div>
+    </section>
+    <section class="auth-panel">
+      <div class="mobile-brand brand"><span class="brand-mark">SC</span><span>SMART CAMPUS</span></div>
+      <div class="auth-content"><span class="eyebrow">STUDENT PORTAL</span><h2>Welcome back</h2><p class="muted">Sign in to manage your campus concerns.</p>
+        <form id="loginForm" class="form-stack">
+          <label>Email address<input type="email" id="email" placeholder="you@college.edu" required></label>
+          <label>Password<input type="password" id="password" placeholder="Enter your password" required></label>
+          <div id="loginError" class="notice error hidden"></div>
+          <button class="btn btn-primary btn-full" type="submit">Sign in <span>→</span></button>
+        </form>
+        <p class="auth-switch">New to Smart Campus? <a href="register.html">Create an account</a></p>
+        <div class="auth-divider"><span>OR</span></div><a class="admin-link" href="admin-login.html">Continue as administrator →</a>
+      </div>
+      <footer class="auth-footer">© 2026 Smart Campus · Student support portal</footer>
+    </section>
+  </main>
+  <script src="js/app.js"></script><script src="js/auth.js"></script>
+</body></html>
